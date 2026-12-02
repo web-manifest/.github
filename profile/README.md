@@ -32,7 +32,7 @@ Generate, validate and parse llms.txt files: tell AI assistants what to read.
 **[ai-bots-db](https://github.com/ai-bots-db/ai-bots-db)**<br>
 The open database of AI crawlers & bots: who runs each one, its official IP ranges, and how to block it.
 
-**[user.agents.txt](https://github.com/user-agents-txt/user.agents.txt)**<br>
+**[user-agents.txt](https://github.com/user-agents-txt/user-agents.txt)**<br>
 Plain-text lists of bot user-agents by purpose: AI bots, search engines, SEO tools, monitoring and more.
 
 ### 🚀 Use it in one minute
